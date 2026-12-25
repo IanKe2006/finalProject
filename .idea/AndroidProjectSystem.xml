@@ -1,6 +1,14 @@
+<<<<<<< HEAD
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="AndroidProjectSystem">
     <option name="providerId" value="com.android.tools.idea.GradleProjectSystem" />
   </component>
+=======
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AndroidProjectSystem">
+    <option name="providerId" value="com.android.tools.idea.GradleProjectSystem" />
+  </component>
+>>>>>>> c7d0b97a399b7ea3488fbb4a33fa7f2ed31b83b2
 </project>
